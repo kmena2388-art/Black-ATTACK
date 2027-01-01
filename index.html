@@ -1,14 +1,41 @@
 <!doctype html>
-<html lang="en" dir="ltr">
+<html lang="en">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#176b59">
-  <title>Kidogogy · Nursery workspace</title>
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="BLACK ATTACK — handcrafted extrait fragrances inspired by Alexandria, Egypt.">
+  <title>BLACK ATTACK — Haute Parfumerie</title>
   <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-  <div id="app"></div>
-  <script type="module" src="./app.js"></script>
+  <header class="header">
+    <a class="brand" href="#hero"><span class="emblem">BA</span><span>BLACK ATTACK<small>SINCE 2027</small></span></a>
+    <nav aria-label="Main navigation"><a href="#collection">Collection</a><a href="#delivery">Alexandria</a><a href="#wishlist">Wishlist</a></nav>
+    <button id="bagButton" class="light">Bag <span id="bagCount">0</span></button>
+  </header>
+  <main>
+    <section id="hero" class="hero">
+      <div class="heroCopy">
+        <div class="badge"><i></i> Alexandria Exclusive Delivery</div>
+        <p class="eyebrow">Since 2027 · Haute Parfumerie</p>
+        <h1>BLACK<br>ATTACK</h1>
+        <p class="lead">An original perfume, packaged with love. Handcrafted matte-black extraits formulated for Mediterranean nights.</p>
+        <div class="actions"><a class="light" href="#collection">Explore scents <span>→</span></a><button class="outline" id="heroBag">Open bag</button></div>
+      </div>
+      <div class="stage" aria-label="Illustration of a matte black perfume bottle"><div id="heroBottle"></div><span class="stageLabel">BLACK ATTACK / EXTRAIT</span></div>
+    </section>
+    <section id="delivery" class="delivery"><div class="deliveryIcon">✦</div><div><p class="eyebrow">Alexandria, Egypt</p><h2>Express hand-delivery across Alexandria</h2><p>Local delivery for your signature scent.</p></div></section>
+    <section id="collection" class="collection">
+      <p class="eyebrow">The atelier collection</p><h2>Signature extraits</h2>
+      <div class="tools"><label>Search scents <input id="search" type="search" placeholder="Name or notes"></label><label>Sort <select id="sort"><option value="featured">Featured</option><option value="asc">Price low to high</option><option value="desc">Price high to low</option><option value="name">Name</option></select></label></div>
+      <div id="categories" class="categories"></div><div id="products" class="products"></div>
+    </section>
+    <section id="wishlist" class="collection"><p class="eyebrow">Your collection</p><h2>Wishlist</h2><div id="wishes"></div></section>
+  </main>
+  <footer><strong>BLACK ATTACK</strong><span>Since 2027 · Alexandria, Egypt</span><span>Made by Karas Mina Soliman</span></footer>
+  <dialog id="drawer"><div class="dialogHead"><h2 id="drawerTitle">Shopping bag</h2><button id="closeDrawer" class="outline" aria-label="Close">✕</button></div><div id="drawerBody"></div></dialog>
+  <div id="toast" role="status"></div>
+  <script src="./app.js"></script>
 </body>
 </html>
